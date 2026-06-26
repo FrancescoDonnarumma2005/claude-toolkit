@@ -1,0 +1,45 @@
+{
+  "name": "claude-toolkit",
+  "owner": {
+    "name": "FrancescoDonnarumma2005",
+    "email": "pagondonnarumma@gmail.com"
+  },
+  "description": "Claude Code toolkit: the multi-agent development pipeline plus optional graphify knowledge-graph integration.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "claude-agent-pipeline",
+      "source": {
+        "source": "github",
+        "repo": "FrancescoDonnarumma2005/claude-agent-pipeline"
+      },
+      "description": "Five-agent development pipeline (context-manager -> backend/frontend developers -> test-writer -> qa-engineer) with a qa-gate commit hook. Optional graphify integration.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FrancescoDonnarumma2005"
+      },
+      "homepage": "https://github.com/FrancescoDonnarumma2005/claude-agent-pipeline",
+      "repository": "https://github.com/FrancescoDonnarumma2005/claude-agent-pipeline",
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["agents", "pipeline", "qa", "testing", "orchestration"]
+    },
+    {
+      "name": "claude-graphify-skill",
+      "source": {
+        "source": "github",
+        "repo": "FrancescoDonnarumma2005/claude-graphify-skill"
+      },
+      "description": "Per-project graphify knowledge-graph setup: PreToolUse hooks (grep -> graphify), git auto-rebuild, CLAUDE.md rules. Pairs with claude-agent-pipeline for graph-aware agents.",
+      "version": "1.0.0",
+      "author": {
+        "name": "FrancescoDonnarumma2005"
+      },
+      "homepage": "https://github.com/FrancescoDonnarumma2005/claude-graphify-skill",
+      "repository": "https://github.com/FrancescoDonnarumma2005/claude-graphify-skill",
+      "license": "MIT",
+      "category": "knowledge",
+      "tags": ["graphify", "knowledge-graph", "retrieval", "tokens"]
+    }
+  ]
+}
